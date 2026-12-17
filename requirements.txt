@@ -77,7 +77,7 @@ torchvision==0.4.2
 tornado==6.0.4
 tqdm==4.48.0
 traitlets==4.3.3
-transformers==3.0.2
+transformers==5.10.1
 tzlocal==2.1
 urllib3==1.25.9
 validators==0.16.0
